@@ -1,16 +1,16 @@
 {
     "homepage": "https://github.com/Loyalsoldier/v2ray-rules-dat",
     "description": "V2Ray 路由规则文件加强版",
-    "version": "202612232203",
+    "version": "202612250103",
     "depends": "v2rayn",
     "checkver": "github",
     "url": [
-        "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612232203/geoip.dat",
-        "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612232203/geosite.dat"
+        "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612250103/geoip.dat",
+        "https://github.com/Loyalsoldier/v2ray-rules-dat/releases/download/202612250103/geosite.dat"
     ],
     "hash": [
-        "ccffaf79d3d76e0474ebdf5c9abc33cd6912f68a22898abddf32c8c063f0eeef",
-        "8cd40042c258df361c026216ec8a953ac06f6f01be1adcf433f2100882828886"
+        "ee2eef2e340ee28729eb2a81929e20fc4662a98151f893f1a04bf4b275606ffc",
+        "900a15a65b2ad76ca394c39cae624cfe7d53e9fb81e2f5d7b7259d61fd565a2a"
     ],
     "post_install": [
         "foreach ($file in @('geoip.dat', 'geosite.dat')) {",
